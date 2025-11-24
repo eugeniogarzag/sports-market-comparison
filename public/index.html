@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports Market Comparison</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; max-width: 800px; margin: 0 auto; }
+        .stats-container { margin-bottom: 30px; padding: 20px; border: 1px solid #ddd; border-radius: 8px; }
+        h1 { color: #333; }
+        h2 { color: #555; border-bottom: 1px solid #eee; padding-bottom: 10px; }
+        .stat-row { display: flex; justify-content: space-between; margin: 10px 0; font-size: 1.1em; }
+        .label { font-weight: bold; }
+        button { padding: 10px 20px; font-size: 1em; cursor: pointer; background: #007bff; color: white; border: none; border-radius: 4px; }
+        button:hover { background: #0056b3; }
+        button:disabled { background: #ccc; cursor: not-allowed; }
+        .error { color: red; margin-top: 10px; }
+        .loading { color: #666; font-style: italic; }
+    </style>
+</head>
+<body>
+    <h1>Sports Market Comparison</h1>
+
+    <div id="kalshi-stats" class="stats-container">
+        <h2>Kalshi</h2>
+        <div class="content">
+            <p class="loading">Waiting for data...</p>
+        </div>
+    </div>
+
+    <div id="polymarket-stats" class="stats-container">
+        <h2>Polymarket</h2>
+        <div class="content">
+            <p class="loading">Waiting for data...</p>
+        </div>
+    </div>
+
+    <button id="refresh-btn">Refresh Data</button>
+    <div id="error-msg" class="error"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
