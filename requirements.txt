@@ -1,5 +1,6 @@
-flask
+marimo
+pandas
+altair
 requests
-cryptography
 python-dotenv
 pytz

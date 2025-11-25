@@ -1,0 +1,262 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.18.0"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "8410895c5b3099da5e773ef86869b455",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "748b50d7b7ec86ba7e425e40a3919739",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "67f2bda9bc716fe215b3b006328dced2",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='vblA-1' random-id='dfbad2d5-025a-e681-37d0-06514082bbd1'><marimo-number data-initial-value='8760' data-label='&quot;&lt;span class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&gt;&lt;span class=&#92;&quot;paragraph&#92;&quot;&gt;Time window (hours)&lt;/span&gt;&lt;/span&gt;&quot;' data-start='1' data-stop='17520' data-step='1' data-debounce='false' data-full-width='false' data-disabled='false'></marimo-number></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "6b1ced1a27e19ac61ffcba5a6abf1130",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='vblA-0' random-id='a3e8aad2-a041-2ecf-c05a-2705317835f4'><marimo-button data-initial-value='0' data-label='&quot;&lt;span class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&gt;&lt;span class=&#92;&quot;paragraph&#92;&quot;&gt;\ud83d\udd04 Refresh Data&lt;/span&gt;&lt;/span&gt;&quot;' data-kind='&quot;success&quot;' data-disabled='false' data-full-width='false'></marimo-button></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "5bb1e9e86daa5ae2ae7d51d7ef303d1d",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "Fetching Polymarket sports metadata...\nFound 90 unique sports tag IDs\nFound 480 events, 3711 markets\nFetching Kalshi sports series (filtering for markets closing within 8760 hours)...\nFound 463 sports series\nFound 13 markets for KXACPI\nFound 1 markets for KXAFRICAF1\nFound 1 markets for KXBANXNUBCAT\nFound 2 markets for KXBOXING\nFound 1 markets for KXBRAZILINF\nFound 5 markets for KXCARDPRESENCEUFCWH\nFound 28 markets for KXCOACHOUTNBA\nFound 12 markets for KXCOACHOUTNCAAFB\nFound 7 markets for KXCPICOREYOY\nFound 8 markets for KXCPIYOY\nTotal: 78 Kalshi sports markets, 10 unique events\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "SFPL",
+      "code_hash": "6ae470cee1cad00ca5af3dfad9fe9020",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "BYtC",
+      "code_hash": "2341dedbe15af488f3c1a3d81198e22b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<div style='display: flex;flex: 1;flex-direction: row;justify-content: space-around;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><div style='flex: 1'><marimo-callout-output data-html='&quot;&lt;span class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&gt;&lt;h3 id=&#92;&quot;polymarket&#92;&quot;&gt;\ud83d\udd35 Polymarket&lt;/h3&gt;&#92;n&lt;table&gt;&#92;n&lt;thead&gt;&#92;n&lt;tr&gt;&#92;n&lt;th&gt;Metric&lt;/th&gt;&#92;n&lt;th&gt;Value&lt;/th&gt;&#92;n&lt;/tr&gt;&#92;n&lt;/thead&gt;&#92;n&lt;tbody&gt;&#92;n&lt;tr&gt;&#92;n&lt;td&gt;&lt;strong&gt;Active Markets&lt;/strong&gt;&lt;/td&gt;&#92;n&lt;td&gt;3,711&lt;/td&gt;&#92;n&lt;/tr&gt;&#92;n&lt;tr&gt;&#92;n&lt;td&gt;&lt;strong&gt;Total Liquidity&lt;/strong&gt;&lt;/td&gt;&#92;n&lt;td&gt;&#36;100,915,870.03&lt;/td&gt;&#92;n&lt;/tr&gt;&#92;n&lt;tr&gt;&#92;n&lt;td&gt;&lt;strong&gt;Unique Events&lt;/strong&gt;&lt;/td&gt;&#92;n&lt;td&gt;480&lt;/td&gt;&#92;n&lt;/tr&gt;&#92;n&lt;/tbody&gt;&#92;n&lt;/table&gt;&lt;/span&gt;&quot;' data-kind='&quot;info&quot;'></marimo-callout-output></div><div style='flex: 1'><marimo-callout-output data-html='&quot;&lt;span class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&gt;&lt;h3 id=&#92;&quot;kalshi&#92;&quot;&gt;\ud83d\udfe2 Kalshi&lt;/h3&gt;&#92;n&lt;table&gt;&#92;n&lt;thead&gt;&#92;n&lt;tr&gt;&#92;n&lt;th&gt;Metric&lt;/th&gt;&#92;n&lt;th&gt;Value&lt;/th&gt;&#92;n&lt;/tr&gt;&#92;n&lt;/thead&gt;&#92;n&lt;tbody&gt;&#92;n&lt;tr&gt;&#92;n&lt;td&gt;&lt;strong&gt;Active Markets&lt;/strong&gt;&lt;/td&gt;&#92;n&lt;td&gt;78&lt;/td&gt;&#92;n&lt;/tr&gt;&#92;n&lt;tr&gt;&#92;n&lt;td&gt;&lt;strong&gt;Total Liquidity&lt;/strong&gt;&lt;/td&gt;&#92;n&lt;td&gt;&#36;5,976,513.66&lt;/td&gt;&#92;n&lt;/tr&gt;&#92;n&lt;tr&gt;&#92;n&lt;td&gt;&lt;strong&gt;Unique Events&lt;/strong&gt;&lt;/td&gt;&#92;n&lt;td&gt;10&lt;/td&gt;&#92;n&lt;/tr&gt;&#92;n&lt;/tbody&gt;&#92;n&lt;/table&gt;&lt;/span&gt;&quot;' data-kind='&quot;success&quot;'></marimo-callout-output></div></div>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Kclp",
+      "code_hash": "9eaef082e7e82e91c8e7f26a34b5aa68",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "emfo",
+      "code_hash": "c40dda24cc4dc8ac270854fd27e3dd3d",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<div style='display: flex;flex: 1;flex-direction: row;justify-content: space-around;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><div style='flex: 1'><div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"polymarket\">\ud83d\udd35 Polymarket</h3></span><marimo-ui-element object-id='Kclp-0' random-id='3642f0e5-db44-7850-5df5-87369adf309f'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;Sport&#92;&quot;:&#92;&quot;KBO&#92;&quot;,&#92;&quot;Markets&#92;&quot;:1124,&#92;&quot;Events&#92;&quot;:89,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;50,447,641&#92;&quot;},{&#92;&quot;Sport&#92;&quot;:&#92;&quot;POR&#92;&quot;,&#92;&quot;Markets&#92;&quot;:1183,&#92;&quot;Events&#92;&quot;:65,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;22,628,931&#92;&quot;},{&#92;&quot;Sport&#92;&quot;:&#92;&quot;UCL&#92;&quot;,&#92;&quot;Markets&#92;&quot;:122,&#92;&quot;Events&#92;&quot;:36,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;18,281,432&#92;&quot;},{&#92;&quot;Sport&#92;&quot;:&#92;&quot;CFB&#92;&quot;,&#92;&quot;Markets&#92;&quot;:426,&#92;&quot;Events&#92;&quot;:43,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;3,655,540&#92;&quot;},{&#92;&quot;Sport&#92;&quot;:&#92;&quot;FL1&#92;&quot;,&#92;&quot;Markets&#92;&quot;:114,&#92;&quot;Events&#92;&quot;:30,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;1,743,916&#92;&quot;},{&#92;&quot;Sport&#92;&quot;:&#92;&quot;SEA&#92;&quot;,&#92;&quot;Markets&#92;&quot;:125,&#92;&quot;Events&#92;&quot;:33,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;1,578,943&#92;&quot;},{&#92;&quot;Sport&#92;&quot;:&#92;&quot;UEL&#92;&quot;,&#92;&quot;Markets&#92;&quot;:126,&#92;&quot;Events&#92;&quot;:36,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;1,214,901&#92;&quot;},{&#92;&quot;Sport&#92;&quot;:&#92;&quot;ERE&#92;&quot;,&#92;&quot;Markets&#92;&quot;:154,&#92;&quot;Events&#92;&quot;:45,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;572,354&#92;&quot;},{&#92;&quot;Sport&#92;&quot;:&#92;&quot;CBB&#92;&quot;,&#92;&quot;Markets&#92;&quot;:90,&#92;&quot;Events&#92;&quot;:1,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;497,703&#92;&quot;},{&#92;&quot;Sport&#92;&quot;:&#92;&quot;CS2&#92;&quot;,&#92;&quot;Markets&#92;&quot;:24,&#92;&quot;Events&#92;&quot;:10,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;170,500&#92;&quot;}]&quot;' data-total-rows='16' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;Sport&quot;,[&quot;string&quot;,&quot;object&quot;]],[&quot;Markets&quot;,[&quot;integer&quot;,&quot;int64&quot;]],[&quot;Events&quot;,[&quot;integer&quot;,&quot;int64&quot;]],[&quot;Liquidity&quot;,[&quot;string&quot;,&quot;object&quot;]]]' data-show-filters='true' data-show-download='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element></div></div><div style='flex: 1'><div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"kalshi\">\ud83d\udfe2 Kalshi</h3></span><marimo-ui-element object-id='Kclp-1' random-id='9ebf0065-afa0-0937-0e48-951d211b3636'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;Sport&#92;&quot;:&#92;&quot;Football&#92;&quot;,&#92;&quot;Markets&#92;&quot;:29,&#92;&quot;Events&#92;&quot;:4,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;5,255,788&#92;&quot;},{&#92;&quot;Sport&#92;&quot;:&#92;&quot;Combat Sports&#92;&quot;,&#92;&quot;Markets&#92;&quot;:7,&#92;&quot;Events&#92;&quot;:2,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;559,016&#92;&quot;},{&#92;&quot;Sport&#92;&quot;:&#92;&quot;Basketball&#92;&quot;,&#92;&quot;Markets&#92;&quot;:41,&#92;&quot;Events&#92;&quot;:3,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;150,304&#92;&quot;},{&#92;&quot;Sport&#92;&quot;:&#92;&quot;Motorsport&#92;&quot;,&#92;&quot;Markets&#92;&quot;:1,&#92;&quot;Events&#92;&quot;:1,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;11,406&#92;&quot;},{&#92;&quot;Sport&#92;&quot;:&#92;&quot;Other Sports&#92;&quot;,&#92;&quot;Markets&#92;&quot;:0,&#92;&quot;Events&#92;&quot;:0,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;0&#92;&quot;},{&#92;&quot;Sport&#92;&quot;:&#92;&quot;Baseball&#92;&quot;,&#92;&quot;Markets&#92;&quot;:0,&#92;&quot;Events&#92;&quot;:0,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;0&#92;&quot;},{&#92;&quot;Sport&#92;&quot;:&#92;&quot;Golf&#92;&quot;,&#92;&quot;Markets&#92;&quot;:0,&#92;&quot;Events&#92;&quot;:0,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;0&#92;&quot;},{&#92;&quot;Sport&#92;&quot;:&#92;&quot;Hockey&#92;&quot;,&#92;&quot;Markets&#92;&quot;:0,&#92;&quot;Events&#92;&quot;:0,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;0&#92;&quot;},{&#92;&quot;Sport&#92;&quot;:&#92;&quot;Soccer&#92;&quot;,&#92;&quot;Markets&#92;&quot;:0,&#92;&quot;Events&#92;&quot;:0,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;0&#92;&quot;}]&quot;' data-total-rows='9' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;Sport&quot;,[&quot;string&quot;,&quot;object&quot;]],[&quot;Markets&quot;,[&quot;integer&quot;,&quot;int64&quot;]],[&quot;Events&quot;,[&quot;integer&quot;,&quot;int64&quot;]],[&quot;Liquidity&quot;,[&quot;string&quot;,&quot;object&quot;]]]' data-show-filters='true' data-show-download='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element></div></div></div>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "nWHF",
+      "code_hash": "e41c0b67534e75a70c4f93af321c6290",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "iLit",
+      "code_hash": "1313f84a46d6b0b852ee7135900c4406",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<div style='display: flex;flex: 1;flex-direction: row;justify-content: space-around;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><marimo-mime-renderer data-mime='&quot;application/vnd.vegalite.v5+json&quot;' data-data='&quot;{&#92;n  &#92;&quot;&#36;schema&#92;&quot;: &#92;&quot;https://vega.github.io/schema/vega-lite/v6.1.0.json&#92;&quot;,&#92;n  &#92;&quot;config&#92;&quot;: {&#92;n    &#92;&quot;view&#92;&quot;: {&#92;n      &#92;&quot;continuousHeight&#92;&quot;: 300,&#92;n      &#92;&quot;continuousWidth&#92;&quot;: 300&#92;n    }&#92;n  },&#92;n  &#92;&quot;data&#92;&quot;: {&#92;n    &#92;&quot;name&#92;&quot;: &#92;&quot;data-7a315717861545929c16826653f0fb03&#92;&quot;&#92;n  },&#92;n  &#92;&quot;datasets&#92;&quot;: {&#92;n    &#92;&quot;data-7a315717861545929c16826653f0fb03&#92;&quot;: [&#92;n      {&#92;n        &#92;&quot;Liquidity&#92;&quot;: 50447641.38802998,&#92;n        &#92;&quot;Markets&#92;&quot;: 1124,&#92;n        &#92;&quot;Sport&#92;&quot;: &#92;&quot;KBO&#92;&quot;&#92;n      },&#92;n      {&#92;n        &#92;&quot;Liquidity&#92;&quot;: 22628931.292530037,&#92;n        &#92;&quot;Markets&#92;&quot;: 1183,&#92;n        &#92;&quot;Sport&#92;&quot;: &#92;&quot;POR&#92;&quot;&#92;n      },&#92;n      {&#92;n        &#92;&quot;Liquidity&#92;&quot;: 18281431.882899992,&#92;n        &#92;&quot;Markets&#92;&quot;: 122,&#92;n        &#92;&quot;Sport&#92;&quot;: &#92;&quot;UCL&#92;&quot;&#92;n      },&#92;n      {&#92;n        &#92;&quot;Liquidity&#92;&quot;: 3655539.8905099984,&#92;n        &#92;&quot;Markets&#92;&quot;: 426,&#92;n        &#92;&quot;Sport&#92;&quot;: &#92;&quot;CFB&#92;&quot;&#92;n      },&#92;n      {&#92;n        &#92;&quot;Liquidity&#92;&quot;: 1743915.9002999994,&#92;n        &#92;&quot;Markets&#92;&quot;: 114,&#92;n        &#92;&quot;Sport&#92;&quot;: &#92;&quot;FL1&#92;&quot;&#92;n      },&#92;n      {&#92;n        &#92;&quot;Liquidity&#92;&quot;: 1578942.8759000003,&#92;n        &#92;&quot;Markets&#92;&quot;: 125,&#92;n        &#92;&quot;Sport&#92;&quot;: &#92;&quot;SEA&#92;&quot;&#92;n      },&#92;n      {&#92;n        &#92;&quot;Liquidity&#92;&quot;: 1214901.3082999995,&#92;n        &#92;&quot;Markets&#92;&quot;: 126,&#92;n        &#92;&quot;Sport&#92;&quot;: &#92;&quot;UEL&#92;&quot;&#92;n      },&#92;n      {&#92;n        &#92;&quot;Liquidity&#92;&quot;: 572354.13907,&#92;n        &#92;&quot;Markets&#92;&quot;: 154,&#92;n        &#92;&quot;Sport&#92;&quot;: &#92;&quot;ERE&#92;&quot;&#92;n      },&#92;n      {&#92;n        &#92;&quot;Liquidity&#92;&quot;: 497703.43591000006,&#92;n        &#92;&quot;Markets&#92;&quot;: 90,&#92;n        &#92;&quot;Sport&#92;&quot;: &#92;&quot;CBB&#92;&quot;&#92;n      },&#92;n      {&#92;n        &#92;&quot;Liquidity&#92;&quot;: 170499.85705999992,&#92;n        &#92;&quot;Markets&#92;&quot;: 24,&#92;n        &#92;&quot;Sport&#92;&quot;: &#92;&quot;CS2&#92;&quot;&#92;n      },&#92;n      {&#92;n        &#92;&quot;Liquidity&#92;&quot;: 64160.45758999999,&#92;n        &#92;&quot;Markets&#92;&quot;: 29,&#92;n        &#92;&quot;Sport&#92;&quot;: &#92;&quot;MLS&#92;&quot;&#92;n      },&#92;n      {&#92;n        &#92;&quot;Liquidity&#92;&quot;: 47784.18270000001,&#92;n        &#92;&quot;Markets&#92;&quot;: 45,&#92;n        &#92;&quot;Sport&#92;&quot;: &#92;&quot;DOTA2&#92;&quot;&#92;n      },&#92;n      {&#92;n        &#92;&quot;Liquidity&#92;&quot;: 4743.3761,&#92;n        &#92;&quot;Markets&#92;&quot;: 24,&#92;n        &#92;&quot;Sport&#92;&quot;: &#92;&quot;DFB&#92;&quot;&#92;n      },&#92;n      {&#92;n        &#92;&quot;Liquidity&#92;&quot;: 3375.2527000000005,&#92;n        &#92;&quot;Markets&#92;&quot;: 35,&#92;n        &#92;&quot;Sport&#92;&quot;: &#92;&quot;VALORANT&#92;&quot;&#92;n      },&#92;n      {&#92;n        &#92;&quot;Liquidity&#92;&quot;: 2049.1684,&#92;n        &#92;&quot;Markets&#92;&quot;: 84,&#92;n        &#92;&quot;Sport&#92;&quot;: &#92;&quot;CDR&#92;&quot;&#92;n      },&#92;n      {&#92;n        &#92;&quot;Liquidity&#92;&quot;: 1895.62561,&#92;n        &#92;&quot;Markets&#92;&quot;: 6,&#92;n        &#92;&quot;Sport&#92;&quot;: &#92;&quot;MLB&#92;&quot;&#92;n      }&#92;n    ]&#92;n  },&#92;n  &#92;&quot;encoding&#92;&quot;: {&#92;n    &#92;&quot;tooltip&#92;&quot;: [&#92;n      {&#92;n        &#92;&quot;field&#92;&quot;: &#92;&quot;Sport&#92;&quot;,&#92;n        &#92;&quot;type&#92;&quot;: &#92;&quot;nominal&#92;&quot;&#92;n      },&#92;n      {&#92;n        &#92;&quot;field&#92;&quot;: &#92;&quot;Liquidity&#92;&quot;,&#92;n        &#92;&quot;format&#92;&quot;: &#92;&quot;&#36;,.0f&#92;&quot;,&#92;n        &#92;&quot;type&#92;&quot;: &#92;&quot;quantitative&#92;&quot;&#92;n      },&#92;n      {&#92;n        &#92;&quot;field&#92;&quot;: &#92;&quot;Markets&#92;&quot;,&#92;n        &#92;&quot;type&#92;&quot;: &#92;&quot;quantitative&#92;&quot;&#92;n      }&#92;n    ],&#92;n    &#92;&quot;x&#92;&quot;: {&#92;n      &#92;&quot;field&#92;&quot;: &#92;&quot;Liquidity&#92;&quot;,&#92;n      &#92;&quot;title&#92;&quot;: &#92;&quot;Liquidity (&#36;)&#92;&quot;,&#92;n      &#92;&quot;type&#92;&quot;: &#92;&quot;quantitative&#92;&quot;&#92;n    },&#92;n    &#92;&quot;y&#92;&quot;: {&#92;n      &#92;&quot;field&#92;&quot;: &#92;&quot;Sport&#92;&quot;,&#92;n      &#92;&quot;sort&#92;&quot;: &#92;&quot;-x&#92;&quot;,&#92;n      &#92;&quot;title&#92;&quot;: null,&#92;n      &#92;&quot;type&#92;&quot;: &#92;&quot;nominal&#92;&quot;&#92;n    }&#92;n  },&#92;n  &#92;&quot;height&#92;&quot;: 300,&#92;n  &#92;&quot;mark&#92;&quot;: {&#92;n    &#92;&quot;color&#92;&quot;: &#92;&quot;#4A90E2&#92;&quot;,&#92;n    &#92;&quot;type&#92;&quot;: &#92;&quot;bar&#92;&quot;&#92;n  },&#92;n  &#92;&quot;title&#92;&quot;: &#92;&quot;&#92;&#92;ud83d&#92;&#92;udd35 Polymarket - Liquidity by Sport&#92;&quot;,&#92;n  &#92;&quot;usermeta&#92;&quot;: {&#92;n    &#92;&quot;embedOptions&#92;&quot;: {}&#92;n  },&#92;n  &#92;&quot;width&#92;&quot;: 350&#92;n}&quot;'></marimo-mime-renderer><marimo-mime-renderer data-mime='&quot;application/vnd.vegalite.v5+json&quot;' data-data='&quot;{&#92;n  &#92;&quot;&#36;schema&#92;&quot;: &#92;&quot;https://vega.github.io/schema/vega-lite/v6.1.0.json&#92;&quot;,&#92;n  &#92;&quot;config&#92;&quot;: {&#92;n    &#92;&quot;view&#92;&quot;: {&#92;n      &#92;&quot;continuousHeight&#92;&quot;: 300,&#92;n      &#92;&quot;continuousWidth&#92;&quot;: 300&#92;n    }&#92;n  },&#92;n  &#92;&quot;data&#92;&quot;: {&#92;n    &#92;&quot;name&#92;&quot;: &#92;&quot;data-897150bcd77a52eac9f3d8a653cf89da&#92;&quot;&#92;n  },&#92;n  &#92;&quot;datasets&#92;&quot;: {&#92;n    &#92;&quot;data-897150bcd77a52eac9f3d8a653cf89da&#92;&quot;: [&#92;n      {&#92;n        &#92;&quot;Liquidity&#92;&quot;: 5255787.849999998,&#92;n        &#92;&quot;Markets&#92;&quot;: 29,&#92;n        &#92;&quot;Sport&#92;&quot;: &#92;&quot;Football&#92;&quot;&#92;n      },&#92;n      {&#92;n        &#92;&quot;Liquidity&#92;&quot;: 559015.7100000001,&#92;n        &#92;&quot;Markets&#92;&quot;: 7,&#92;n        &#92;&quot;Sport&#92;&quot;: &#92;&quot;Combat Sports&#92;&quot;&#92;n      },&#92;n      {&#92;n        &#92;&quot;Liquidity&#92;&quot;: 150304.36000000004,&#92;n        &#92;&quot;Markets&#92;&quot;: 41,&#92;n        &#92;&quot;Sport&#92;&quot;: &#92;&quot;Basketball&#92;&quot;&#92;n      },&#92;n      {&#92;n        &#92;&quot;Liquidity&#92;&quot;: 11405.74,&#92;n        &#92;&quot;Markets&#92;&quot;: 1,&#92;n        &#92;&quot;Sport&#92;&quot;: &#92;&quot;Motorsport&#92;&quot;&#92;n      },&#92;n      {&#92;n        &#92;&quot;Liquidity&#92;&quot;: 0.0,&#92;n        &#92;&quot;Markets&#92;&quot;: 0,&#92;n        &#92;&quot;Sport&#92;&quot;: &#92;&quot;Other Sports&#92;&quot;&#92;n      },&#92;n      {&#92;n        &#92;&quot;Liquidity&#92;&quot;: 0.0,&#92;n        &#92;&quot;Markets&#92;&quot;: 0,&#92;n        &#92;&quot;Sport&#92;&quot;: &#92;&quot;Baseball&#92;&quot;&#92;n      },&#92;n      {&#92;n        &#92;&quot;Liquidity&#92;&quot;: 0.0,&#92;n        &#92;&quot;Markets&#92;&quot;: 0,&#92;n        &#92;&quot;Sport&#92;&quot;: &#92;&quot;Golf&#92;&quot;&#92;n      },&#92;n      {&#92;n        &#92;&quot;Liquidity&#92;&quot;: 0.0,&#92;n        &#92;&quot;Markets&#92;&quot;: 0,&#92;n        &#92;&quot;Sport&#92;&quot;: &#92;&quot;Hockey&#92;&quot;&#92;n      },&#92;n      {&#92;n        &#92;&quot;Liquidity&#92;&quot;: 0.0,&#92;n        &#92;&quot;Markets&#92;&quot;: 0,&#92;n        &#92;&quot;Sport&#92;&quot;: &#92;&quot;Soccer&#92;&quot;&#92;n      }&#92;n    ]&#92;n  },&#92;n  &#92;&quot;encoding&#92;&quot;: {&#92;n    &#92;&quot;tooltip&#92;&quot;: [&#92;n      {&#92;n        &#92;&quot;field&#92;&quot;: &#92;&quot;Sport&#92;&quot;,&#92;n        &#92;&quot;type&#92;&quot;: &#92;&quot;nominal&#92;&quot;&#92;n      },&#92;n      {&#92;n        &#92;&quot;field&#92;&quot;: &#92;&quot;Liquidity&#92;&quot;,&#92;n        &#92;&quot;format&#92;&quot;: &#92;&quot;&#36;,.0f&#92;&quot;,&#92;n        &#92;&quot;type&#92;&quot;: &#92;&quot;quantitative&#92;&quot;&#92;n      },&#92;n      {&#92;n        &#92;&quot;field&#92;&quot;: &#92;&quot;Markets&#92;&quot;,&#92;n        &#92;&quot;type&#92;&quot;: &#92;&quot;quantitative&#92;&quot;&#92;n      }&#92;n    ],&#92;n    &#92;&quot;x&#92;&quot;: {&#92;n      &#92;&quot;field&#92;&quot;: &#92;&quot;Liquidity&#92;&quot;,&#92;n      &#92;&quot;title&#92;&quot;: &#92;&quot;Liquidity (&#36;)&#92;&quot;,&#92;n      &#92;&quot;type&#92;&quot;: &#92;&quot;quantitative&#92;&quot;&#92;n    },&#92;n    &#92;&quot;y&#92;&quot;: {&#92;n      &#92;&quot;field&#92;&quot;: &#92;&quot;Sport&#92;&quot;,&#92;n      &#92;&quot;sort&#92;&quot;: &#92;&quot;-x&#92;&quot;,&#92;n      &#92;&quot;title&#92;&quot;: null,&#92;n      &#92;&quot;type&#92;&quot;: &#92;&quot;nominal&#92;&quot;&#92;n    }&#92;n  },&#92;n  &#92;&quot;height&#92;&quot;: 300,&#92;n  &#92;&quot;mark&#92;&quot;: {&#92;n    &#92;&quot;color&#92;&quot;: &#92;&quot;#50C878&#92;&quot;,&#92;n    &#92;&quot;type&#92;&quot;: &#92;&quot;bar&#92;&quot;&#92;n  },&#92;n  &#92;&quot;title&#92;&quot;: &#92;&quot;&#92;&#92;ud83d&#92;&#92;udfe2 Kalshi - Liquidity by Sport&#92;&quot;,&#92;n  &#92;&quot;usermeta&#92;&quot;: {&#92;n    &#92;&quot;embedOptions&#92;&quot;: {}&#92;n  },&#92;n  &#92;&quot;width&#92;&quot;: 350&#92;n}&quot;'></marimo-mime-renderer></div>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ROlb",
+      "code_hash": "3ce5f27d48a05f4aa8a610a1b9771904",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "qnkX",
+      "code_hash": "08739e229b78f75f9b4f75301a40d574",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<div style='display: flex;flex: 1;flex-direction: row;justify-content: space-around;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><div style='flex: 1'><div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"polymarket-markets-top-by-liquidity\">\ud83d\udd35 Polymarket Markets (Top by Liquidity)</h3></span><marimo-ui-element object-id='ROlb-0' random-id='fe3b49e3-5c0c-1fd7-ff5b-8265705c9e77'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;&#92;&quot;:85,&#92;&quot;Sport&#92;&quot;:&#92;&quot;KBO&#92;&quot;,&#92;&quot;Event&#92;&quot;:&#92;&quot;Super Bowl Champion 2026&#92;&quot;,&#92;&quot;Question&#92;&quot;:&#92;&quot;Will the New York Jets win Super Bowl 2026?&#92;&quot;,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;2,664,113.41&#92;&quot;},{&#92;&quot;&#92;&quot;:83,&#92;&quot;Sport&#92;&quot;:&#92;&quot;KBO&#92;&quot;,&#92;&quot;Event&#92;&quot;:&#92;&quot;Super Bowl Champion 2026&#92;&quot;,&#92;&quot;Question&#92;&quot;:&#92;&quot;Will the New Orleans Saints win Super Bowl 2026?&#92;&quot;,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;2,625,393.22&#92;&quot;},{&#92;&quot;&#92;&quot;:68,&#92;&quot;Sport&#92;&quot;:&#92;&quot;KBO&#92;&quot;,&#92;&quot;Event&#92;&quot;:&#92;&quot;Super Bowl Champion 2026&#92;&quot;,&#92;&quot;Question&#92;&quot;:&#92;&quot;Will the Cleveland Browns win Super Bowl 2026?&#92;&quot;,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;2,548,087.60&#92;&quot;},{&#92;&quot;&#92;&quot;:80,&#92;&quot;Sport&#92;&quot;:&#92;&quot;KBO&#92;&quot;,&#92;&quot;Event&#92;&quot;:&#92;&quot;Super Bowl Champion 2026&#92;&quot;,&#92;&quot;Question&#92;&quot;:&#92;&quot;Will the Miami Dolphins win Super Bowl 2026?&#92;&quot;,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;2,419,240.62&#92;&quot;},{&#92;&quot;&#92;&quot;:61,&#92;&quot;Sport&#92;&quot;:&#92;&quot;KBO&#92;&quot;,&#92;&quot;Event&#92;&quot;:&#92;&quot;Super Bowl Champion 2026&#92;&quot;,&#92;&quot;Question&#92;&quot;:&#92;&quot;Will the Arizona Cardinals win Super Bowl 2026?&#92;&quot;,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;2,409,022.92&#92;&quot;},{&#92;&quot;&#92;&quot;:77,&#92;&quot;Sport&#92;&quot;:&#92;&quot;KBO&#92;&quot;,&#92;&quot;Event&#92;&quot;:&#92;&quot;Super Bowl Champion 2026&#92;&quot;,&#92;&quot;Question&#92;&quot;:&#92;&quot;Will the Las Vegas Raiders win Super Bowl 2026?&#92;&quot;,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;2,398,845.64&#92;&quot;},{&#92;&quot;&#92;&quot;:91,&#92;&quot;Sport&#92;&quot;:&#92;&quot;KBO&#92;&quot;,&#92;&quot;Event&#92;&quot;:&#92;&quot;Super Bowl Champion 2026&#92;&quot;,&#92;&quot;Question&#92;&quot;:&#92;&quot;Will the Tennessee Titans win Super Bowl 2026?&#92;&quot;,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;2,382,197.40&#92;&quot;},{&#92;&quot;&#92;&quot;:92,&#92;&quot;Sport&#92;&quot;:&#92;&quot;KBO&#92;&quot;,&#92;&quot;Event&#92;&quot;:&#92;&quot;Super Bowl Champion 2026&#92;&quot;,&#92;&quot;Question&#92;&quot;:&#92;&quot;Will the Washington Commanders win Super Bowl 2026?&#92;&quot;,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;2,304,336.79&#92;&quot;},{&#92;&quot;&#92;&quot;:62,&#92;&quot;Sport&#92;&quot;:&#92;&quot;KBO&#92;&quot;,&#92;&quot;Event&#92;&quot;:&#92;&quot;Super Bowl Champion 2026&#92;&quot;,&#92;&quot;Question&#92;&quot;:&#92;&quot;Will the Atlanta Falcons win Super Bowl 2026?&#92;&quot;,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;2,132,260.45&#92;&quot;},{&#92;&quot;&#92;&quot;:67,&#92;&quot;Sport&#92;&quot;:&#92;&quot;KBO&#92;&quot;,&#92;&quot;Event&#92;&quot;:&#92;&quot;Super Bowl Champion 2026&#92;&quot;,&#92;&quot;Question&#92;&quot;:&#92;&quot;Will the Cincinnati Bengals win Super Bowl 2026?&#92;&quot;,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;2,017,982.64&#92;&quot;}]&quot;' data-total-rows='50' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;Sport&quot;,[&quot;string&quot;,&quot;object&quot;]],[&quot;Event&quot;,[&quot;string&quot;,&quot;object&quot;]],[&quot;Question&quot;,[&quot;string&quot;,&quot;object&quot;]],[&quot;Liquidity&quot;,[&quot;string&quot;,&quot;object&quot;]]]' data-show-filters='true' data-show-download='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[[&quot;&quot;,[&quot;integer&quot;,&quot;int64&quot;]]]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element></div></div><div style='flex: 1'><div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"kalshi-markets-top-by-liquidity\">\ud83d\udfe2 Kalshi Markets (Top by Liquidity)</h3></span><marimo-ui-element object-id='ROlb-1' random-id='530d628a-373c-b795-d3f3-6e3db9649169'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;&#92;&quot;:7,&#92;&quot;Sport&#92;&quot;:&#92;&quot;Football&#92;&quot;,&#92;&quot;Event&#92;&quot;:&#92;&quot;KXACPI-2025&#92;&quot;,&#92;&quot;Question&#92;&quot;:&#92;&quot;Will **inflation** in 2025 be above_below_between ?&#92;&quot;,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;424,142.86&#92;&quot;},{&#92;&quot;&#92;&quot;:8,&#92;&quot;Sport&#92;&quot;:&#92;&quot;Football&#92;&quot;,&#92;&quot;Event&#92;&quot;:&#92;&quot;KXACPI-2025&#92;&quot;,&#92;&quot;Question&#92;&quot;:&#92;&quot;Will **inflation** in 2025 be above_below_between ?&#92;&quot;,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;398,821.97&#92;&quot;},{&#92;&quot;&#92;&quot;:10,&#92;&quot;Sport&#92;&quot;:&#92;&quot;Football&#92;&quot;,&#92;&quot;Event&#92;&quot;:&#92;&quot;KXACPI-2025&#92;&quot;,&#92;&quot;Question&#92;&quot;:&#92;&quot;Will **inflation** in 2025 be above_below_between ?&#92;&quot;,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;395,221.79&#92;&quot;},{&#92;&quot;&#92;&quot;:11,&#92;&quot;Sport&#92;&quot;:&#92;&quot;Football&#92;&quot;,&#92;&quot;Event&#92;&quot;:&#92;&quot;KXACPI-2025&#92;&quot;,&#92;&quot;Question&#92;&quot;:&#92;&quot;Will **inflation** in 2025 be above_below_between ?&#92;&quot;,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;395,114.67&#92;&quot;},{&#92;&quot;&#92;&quot;:4,&#92;&quot;Sport&#92;&quot;:&#92;&quot;Football&#92;&quot;,&#92;&quot;Event&#92;&quot;:&#92;&quot;KXACPI-2025&#92;&quot;,&#92;&quot;Question&#92;&quot;:&#92;&quot;Will **inflation** in 2025 be above_below_between ?&#92;&quot;,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;395,066.97&#92;&quot;},{&#92;&quot;&#92;&quot;:0,&#92;&quot;Sport&#92;&quot;:&#92;&quot;Football&#92;&quot;,&#92;&quot;Event&#92;&quot;:&#92;&quot;KXACPI-2025&#92;&quot;,&#92;&quot;Question&#92;&quot;:&#92;&quot;Will **inflation** in 2025 be above_below_between ?&#92;&quot;,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;394,980.88&#92;&quot;},{&#92;&quot;&#92;&quot;:9,&#92;&quot;Sport&#92;&quot;:&#92;&quot;Football&#92;&quot;,&#92;&quot;Event&#92;&quot;:&#92;&quot;KXACPI-2025&#92;&quot;,&#92;&quot;Question&#92;&quot;:&#92;&quot;Will **inflation** in 2025 be above_below_between ?&#92;&quot;,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;394,978.37&#92;&quot;},{&#92;&quot;&#92;&quot;:3,&#92;&quot;Sport&#92;&quot;:&#92;&quot;Football&#92;&quot;,&#92;&quot;Event&#92;&quot;:&#92;&quot;KXACPI-2025&#92;&quot;,&#92;&quot;Question&#92;&quot;:&#92;&quot;Will **inflation** in 2025 be above_below_between ?&#92;&quot;,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;394,886.93&#92;&quot;},{&#92;&quot;&#92;&quot;:1,&#92;&quot;Sport&#92;&quot;:&#92;&quot;Football&#92;&quot;,&#92;&quot;Event&#92;&quot;:&#92;&quot;KXACPI-2025&#92;&quot;,&#92;&quot;Question&#92;&quot;:&#92;&quot;Will **inflation** in 2025 be above_below_between ?&#92;&quot;,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;394,876.13&#92;&quot;},{&#92;&quot;&#92;&quot;:12,&#92;&quot;Sport&#92;&quot;:&#92;&quot;Football&#92;&quot;,&#92;&quot;Event&#92;&quot;:&#92;&quot;KXACPI-2025&#92;&quot;,&#92;&quot;Question&#92;&quot;:&#92;&quot;Will **inflation** in 2025 be above_below_between ?&#92;&quot;,&#92;&quot;Liquidity&#92;&quot;:&#92;&quot;&#36;394,811.08&#92;&quot;}]&quot;' data-total-rows='50' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;Sport&quot;,[&quot;string&quot;,&quot;object&quot;]],[&quot;Event&quot;,[&quot;string&quot;,&quot;object&quot;]],[&quot;Question&quot;,[&quot;string&quot;,&quot;object&quot;]],[&quot;Liquidity&quot;,[&quot;string&quot;,&quot;object&quot;]]]' data-show-filters='true' data-show-download='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[[&quot;&quot;,[&quot;integer&quot;,&quot;int64&quot;]]]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element></div></div></div>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": null,
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": null,
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "RGSE",
+      "code_hash": null,
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Hstk",
+      "code_hash": null,
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ZHCJ",
+      "code_hash": null,
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "TqIu",
+      "code_hash": null,
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}
