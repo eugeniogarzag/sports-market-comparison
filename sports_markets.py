@@ -620,8 +620,8 @@ def _(kalshi_data, mo, pd, polymarket_data):
         poly_display_df['Question'] = poly_display_df['Question'].str[:50] + '...'
 
         poly_markets_table = mo.vstack([
-            mo.md("### 🔵 Polymarket Markets (Top by Volume)"),
-            mo.ui.table(poly_display_df.head(50), selection=None)
+            mo.md("### 🔵 Polymarket Markets (All Markets by Volume)"),
+            mo.ui.table(poly_display_df, selection=None)
         ])
     else:
         poly_markets_table = mo.md("No Polymarket market data available")
@@ -642,8 +642,8 @@ def _(kalshi_data, mo, pd, polymarket_data):
         kalshi_display_df['Question'] = kalshi_display_df['Question'].str[:50] + '...'
 
         kalshi_markets_table = mo.vstack([
-            mo.md("### 🟢 Kalshi Markets (Top by Volume)"),
-            mo.ui.table(kalshi_display_df.head(50), selection=None)
+            mo.md("### 🟢 Kalshi Markets (All Markets by Volume)"),
+            mo.ui.table(kalshi_display_df, selection=None)
         ])
     else:
         kalshi_markets_table = mo.md("No Kalshi market data available")
